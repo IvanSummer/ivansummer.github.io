@@ -1,28 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>夏意欢</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    
+
+    :root {
+      --ink:   #3b3226;
+      --ink-2: #6b5f4d;
+      --accent:#a9762b;
+      --paper: #fdf8ef;
+      --line:  #e6dcc7;
+    }
+
     body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", KaiTi, kaiti, serif;
+      min-height: 100vh;
       display: grid;
       place-items: center;
-      height: 100vh;        
+      padding: 48px 20px;
+    }
+
+    .card { max-width: 520px; width: 100%; text-align: center; }
+
+    h1 {
+      font-size: 36px;
+      font-weight: normal;
+      letter-spacing: 8px;
+      text-indent: 8px;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .rule {
+      width: 100px;
+      height: 1px;
+      background: var(--line);
+      margin: 20px auto 26px;
+    }
+
+    .welcome { font-size: 20px; line-height: 2; margin-bottom: 20px; }
+
+    nav a {
+      display: block;
+      font-size: 20px;
+      line-height: 2.1;
+      color: var(--ink);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    hr { border: none; border-top: 1px solid var(--line); margin: 26px auto; width: 60%; }
+
+    .contact { font-size: 18px; line-height: 2; color: var(--ink-2); }
+    .contact b { color: var(--accent); font-weight: normal; }
+
+    .thanks { font-size: 20px; margin: 26px 0 10px; }
+    .updated { font-size: 15px; color: #8b8071; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 30px; }
+      .welcome, nav a { font-size: 18px; }
+      .contact, .thanks { font-size: 17px; }
     }
   </style>
-  <title>夏意欢</title>
 </head>
 <body>
-    <p style="font-size:20px;font-family:kaiti;display:grid; place-items:center;" >欢迎来到夏意欢的个人网站。
-    <br><a href="/about.html">自我介绍</a>
-  	<br><a href="/article/">我的文字</a>
-  	<br><a href="/art/">我的艺术</a>
-  	<br><a href="/tosomebody/">致一些人</a>
-    <br><a href="/contact.html">联系我</a>
-  	<br><a href="/more.html">这个网站上的其他内容</a>
-  	<br>感谢看见！
-    <br>更新于2026年8月25日</p>
-  
+  <main class="card">
+
+    <h1>夏意欢</h1>
+    <div class="rule"></div>
+
+    <p class="welcome">欢迎来到夏意欢的个人网站。</p>
+
+    <nav>
+      <a href="/about.html">自我介绍</a>
+      <a href="/article/">我的文字</a>
+      <a href="/art/">我的艺术</a>
+    </nav>
+
+    <hr>
+
+    <div class="contact">
+      联系我<br>
+      微信号 <b>xiayivansummerkaikan</b><br>
+      QQ号 <b>3955625467</b>
+    </div>
+
+    <p class="thanks">感谢看见！</p>
+    <p class="updated">更新于2026年12月6日</p>
+
+  </main>
 </body>
 </html>
