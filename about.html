@@ -1,19 +1,113 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <title>自我介绍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自我介绍 · 夏意欢</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --ink:   #3b3226;
+      --ink-2: #6b5f4d;
+      --accent:#a9762b;
+      --paper: #fdf8ef;
+      --line:  #e6dcc7;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Kaiti SC", "STKaiti", KaiTi, kaiti, "Songti SC", serif;
+      line-height: 2;
+      padding: 56px 20px 80px;
+    }
+
+    .wrap { max-width: 720px; margin: 0 auto; }
+
+    h1 {
+      font-size: 30px;
+      font-weight: normal;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .rule {
+      width: 100px;
+      height: 1px;
+      background: var(--line);
+      margin: 18px 0 28px;
+    }
+
+    p.bio {
+      font-size: 20px;
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    figure {
+      margin: 38px 0 30px;
+      text-align: center;
+    }
+
+    figure img {
+      max-width: 100%;
+      width: 100%;
+      border-radius: 4px;
+      box-shadow: 0 4px 18px rgba(59, 50, 38, .12);
+      display: block;
+    }
+
+    figcaption {
+      font-size: 15px;
+      color: #8b8071;
+      margin-top: 10px;
+      letter-spacing: 1px;
+    }
+
+    .updated { font-size: 17px; color: var(--ink-2); margin-top: 24px; }
+
+    .back {
+      margin-top: 34px;
+      text-align: center;
+      font-size: 17px;
+    }
+    .back a {
+      color: var(--ink-2);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    .back a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    @media (max-width: 600px) {
+      body { padding: 36px 16px 60px; line-height: 1.9; }
+      p.bio { font-size: 18px; }
+      h1 { font-size: 26px; }
+    }
+  </style>
 </head>
 <body>
-  <h1 style="font-size:30px;font-family:kaiti;">自我介绍</h1>  
-  <p style="font-size:20px;font-family:kaiti;" >夏意欢，男，广西桂林人，祖籍贵州遵义。出生于2013年9月。
-  <br>小学就读于桂林理工大学附属小学，现就读于桂林市奎光学校。
-  <br>艺术方面，我对绘画和钢琴演奏均有较久的接触，有较高的音乐水平。曾在多项自治区级、市区级钢琴赛事中获奖。
-  <br>科技方面，我随小学母校参加过多次创客比赛以及智能车比赛，曾在多项自治区级、市区级赛事中获奖。同时，我还在学习软件编程，在多个著名的线上赛事中获得过不错的成绩。
-  <br>我爱好广泛，写作、运动、学习都是我的爱好。我热爱生活，在校期间我获得的主要的荣誉就是学习和上述两类，但我对广大的世界始终保有好奇心和热爱。我喜欢进行写作随笔、即兴音乐、出数学题等活动，即使我没有在这上面取得瞩目的成功。
-  <br>关于我，不必事无巨细地罗列信息，事实上有很多机会去这样做。我更想听见所有人的故事，用我的故事。希望看了这段文字，你能产生一个无比美好的梦，或是对我有了点别的认识。
-  <br>更新于2026年8月25日</p>
-  <br><a href="/index.html">返回首页-></a>
+  <div class="wrap">
 
+    <h1>自我介绍</h1>
+    <div class="rule"></div>
+
+    <p class="bio">夏意欢，男，广西桂林人，祖籍贵州遵义。出生于2013年9月。</p>
+    <p class="bio">小学就读于桂林理工大学附属小学，现就读于桂林市奎光学校。</p>
+    <p class="bio">艺术方面，我对绘画和钢琴演奏均有较久的接触，有较高的音乐水平。曾在多项自治区级、市区级钢琴赛事中获奖。</p>
+    <p class="bio">科技方面，我随小学母校参加过多次创客比赛以及智能车比赛，曾在多项自治区级、市区级赛事中获奖。同时，我还在学习软件编程，在多个著名的线上赛事中获得过不错的成绩。</p>
+    <p class="bio">我爱好广泛，写作、运动、学习都是我的爱好。我热爱生活，在校期间我获得的主要的荣誉就是学习和上述两类，但我对广大的世界始终保有好奇心和热爱。我喜欢进行写作随笔、即兴音乐、出数学题等活动，即使我没有在这上面取得瞩目的成功。</p>
+    <p class="bio">关于我，不必事无巨细地罗列信息，事实上有很多机会去这样做。我更想听见所有人的故事，用我的故事。希望看了这段文字，你能产生一个无比美好的梦，或是对我有了点别的认识。</p>
+
+    <figure>
+      <img src="images/train-20251213.jpg" alt="2025年12月13日摄于南宁至桂林的列车上">
+      <figcaption>2025.12.13 · 摄于南宁至桂林的列车上</figcaption>
+    </figure>
+
+    <p class="updated">更新于2026年12月6日</p>
+
+    <p class="back"><a href="/index.html">返回首页-&gt;</a></p>
+
+  </div>
 </body>
 </html>
